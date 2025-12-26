@@ -1,0 +1,27 @@
+alert('Bem vindo! Me diga se está bem, eu vou ouvir a resposta só se você disser em voz alta. Sente-se confortavelmente e tente advinhar meu número secreto')
+alert('Tudo pronto?')
+let numeroMaximo = 100;
+
+let numeroSecreto = parseInt(Math.random() * numeroMaximo + 1); 
+console.log(numeroSecreto);
+let Chute 
+let tentativas = 1;
+
+// enquanto o número não aparecer ele não mostra a tela
+while (Chute != numeroSecreto){
+        Chute = prompt(`escolha um número de 1 a ${numeroMaximo}`)
+        if (numeroSecreto == Chute) {
+            break
+       
+    } else {
+        if (Chute > numeroSecreto) {
+            alert(`OPA! Tenta de novo, mas dessa vez escolha um número menor que ${Chute}`)
+        } else {
+            alert(`OPA! Tenta de novo, mas dessa vez escolha um número maior que ${Chute}`)
+        } 
+        tentativas++
+    }
+} 
+
+let palavraTentativa = tentativas > 1 ? 'tentativas' : 'tentativa' 
+alert(`Parabéns, está correto!Você acertou com ${tentativas} ${palavraTentativa}. Você daria uma boa vidente! HAHA :)`)
